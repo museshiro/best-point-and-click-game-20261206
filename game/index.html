@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lighthouse Keeper's Cat — a point-and-click adventure</title>
+<meta name="description" content="One stormy night in a lighthouse: Wren, the keeper's apprentice, must relight the great lamp before dawn. A point-and-click adventure starring Marlow the cat.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="stage">
+  <header class="topbar">
+    <h1>The Lighthouse Keeper's Cat</h1>
+    <p class="tagline">One stormy night. One dead lamp. One cat who refuses to help.</p>
+  </header>
+
+  <div class="scene-wrap">
+    <canvas id="scene" width="1280" height="720" aria-label="The lighthouse lamp room: storm window, brass lamp, cupboard, sleeping cat"></canvas>
+    <div id="menu" class="menu" role="dialog" aria-label="How to play">
+      <h2>How to play</h2>
+      <p>The lamp is out and a ship is waiting in the storm. Find the spare wick, fit it, oil the lamp, and light it before dawn.</p>
+      <ul>
+        <li><strong>Click</strong> a glowing hotspot to look, take, or use.</li>
+        <li><strong>Click</strong> an inventory item, then a hotspot, to use it there.</li>
+        <li><strong>Tab</strong> cycles hotspots · <strong>Enter</strong> interacts · <strong>I</strong> dims the inventory · <strong>Esc</strong> restarts.</li>
+      </ul>
+      <button type="button">Begin the night shift</button>
+    </div>
+  </div>
+
+  <p id="hint" class="hint" aria-live="polite">Hover a glowing outline to see what it is.</p>
+  <p id="dialogue" class="dialogue" aria-live="polite">Wren: The lamp went out, the sea went dark, and Marlow just yawned.</p>
+
+  <section class="inventory-bar" aria-label="Inventory">
+    <span class="inv-label">Inventory <em id="inv-state">2 items</em></span>
+    <div id="inventory" class="inventory"></div>
+    <span id="status" class="status">Lamp: lamp dark · 0s · 0 steps</span>
+  </section>
+
+  <footer class="foot">
+    <p>A tiny point-and-click adventure. No downloads, no network — just you, a lamp, and a cat with seniority.</p>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
